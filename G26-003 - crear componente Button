@@ -1,0 +1,40 @@
+# Prompt para Claude Code — Componente Button
+
+Crea un component set llamado button en esta página de Figma: [Link a la página]
+
+## Anatomía y tokens
+
+Utiliza la documentación con la anatomía de los botones. Los botones usarán los valores y variables que ves en esta anatomía: [Link a la documentación de anatomía]
+
+Utiliza variables de este archivo de Figma: [Link al archivo del sistema de diseño]
+
+## Variantes de tamaño (size)
+
+- SM: padding vertical 8px, padding horizontal 12px, gap 6px, radius 6px, texto 14px, icono 16px
+- MD: padding vertical 10px, padding horizontal 16px, gap 8px, radius 8px, texto 16px, icono 20px
+- LG: padding vertical 12px, padding horizontal 20px, gap 10px, radius 8px, texto 18px, icono 24px
+
+## Variantes de forma (shape)
+
+- rectangle: usa los radius de la anatomía
+- pill: usa radius full (disponible en el archivo de Figma como variable)
+
+## Variantes de estado (state)
+
+- default: color de fondo gris casi negro, label e iconos en gris casi blanco
+- over: color de fondo más claro que default, label e iconos del mismo color que default
+- disable: igual que default pero con opacidad al 50%
+
+## Iconos
+
+Los iconos de cada variante serán instancias de este icono: [Link a la instancia del icono]
+
+## Properties
+
+Crea properties booleanas para:
+- Mostrar u ocultar el left icon (show_left_icon)
+- Mostrar u ocultar el right icon (show_right_icon)
+
+Crea instance swap para cambiar iconos en left y right.
+
+Crea una property de texto para editar el contenido de la cadena de texto label.
