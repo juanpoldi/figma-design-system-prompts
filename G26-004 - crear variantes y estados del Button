@@ -1,0 +1,48 @@
+# Prompts · Estados de un botón en Figma (G26-004)
+
+Plantillas de los dos prompts que usé con Claude Code para iterar el componente botón del UX fomo Design System: crear variantes nuevas y añadir el estado loading.
+
+Rellena los huecos marcados con `[ ]` y adáptalos a tu propio sistema.
+
+## Prompt 1 · Crear variantes nuevas
+
+```
+Analiza este componente botón: [LINK AL COMPONENTE EN FIGMA]
+
+Crea las variantes: [variante-1], [variante-2], [variante-3]...
+
+- Las variantes neutras (ej. outline, ghost) parten del default,
+  ajustando borde y fondo según corresponda.
+- Las variantes semánticas (ej. success, warning, error) usan
+  su color correspondiente.
+
+Verifica visualmente cada variante al terminar.
+```
+
+En el vídeo lo usé para crear: outline, ghost, success, warning y error.
+
+## Prompt 2 · Añadir el estado loading
+
+```
+Añade un nuevo estado "loading" a todas las variantes.
+
+A ese estado:
+- Quítale las propiedades de left y right icon.
+- Quita la instancia del right icon.
+- Reemplaza la instancia del left icon por una instancia
+  del icono loading: [LINK AL ICONO EN LA PÁGINA ICONS]
+```
+
+### Ajuste del Prompt 2
+
+Si el loading aparece donde no debe, corrige con esto:
+
+```
+El icono loading déjalo únicamente en el estado loading.
+
+El resto de estados de todas las variantes tendrán propiedad
+booleana e instant swap para el left icon, mostrando una
+instancia del icono [NOMBRE-ICONO].
+```
+
+Apunte: esta corrección te la ahorras si compruebas antes que las instancias del left icon ya tienen la propiedad booleana y el instant swap. Pruébalo primero, promptea después.
